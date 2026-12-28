@@ -1,0 +1,5 @@
+name: "xizong_tutor"
+title: "西综讲题"
+description: "按用户跟的老师的讲义体系讲解考研西综题目，精准定位每个题考查的知识点。"
+category: "Work and knowledge"
+include_in_prompt: true
