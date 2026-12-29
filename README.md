@@ -2,13 +2,13 @@
 
 > 把你跟的老师的讲义体系，提炼成一个 AI 能查、能讲题、能出题的知识库 + Skill。
 
-[![GitHub stars](https://img.shields.io/github/stars/2084826807-art/ai-tiantianshixiong?style=flat-square)](https://github.com/2084826807-art/ai-tiantianshixiong/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/2084826807-art/ai-ttsx?style=flat-square)](https://github.com/2084826807-art/ai-ttsx/stargazers)
 ![306](https://img.shields.io/badge/考研-306%20西医综合-blue?style=flat-square)
 ![Skill](https://img.shields.io/badge/AI-Skill%20框架-green?style=flat-square)
 
 AI 通用医学知识再强，讲题口径也对不上你跟的老师——重点分级、记忆框架、易错陷阱、答案口径，全是老师体系里的。解决办法不是让 AI 背更多，而是把讲义**提炼**成结构化知识库，再用一套讲题 / 出题规则约束它，让它每道题都落回你学过的知识点上。
 
-这套框架是作者备考 306 西综期间实际用了一整轮的：知识库按系统与章节组织，配套题库累计整理数百套、数千道题目，讲题标注出处、错题可回溯复盘。仓库只开源方法与框架，讲义内容自备（原因见文末声明）。
+这套框架是作者备考 306 西综期间实际用了一整轮的：知识库按系统与章节组织，配套题库累计整理 677 套、近八千道题目（学成归类题＋历年真题＋模拟题，按系统与章节组织），讲题标注出处、错题可回溯复盘。仓库只开源方法与框架，讲义内容自备（原因见文末声明）。
 
 ## 它能做什么
 
@@ -36,7 +36,7 @@ AI 通用医学知识再强，讲题口径也对不上你跟的老师——重�
 
 ## 怎么用
 
-1. 准备你自己的讲义 / 思维导图材料（你有权使用的那份）。
+1. 准备你自己的讲义 / 思维导图材料（你有权使用的那份）。讲义与思维导图请购买正版课程后导入使用，本仓库不提供课程材料。
 2. 按 `jiangyi/README.md` 的组织方式，把材料提炼成分科、分册的 Markdown 文件放进 `jiangyi/`：每个知识点一个条目，标重点等级，写清要点、易错点、常见考法。提炼这一步本身也可以让 AI 干——把讲义喂给它，按模板输出，你抽查校对。
 3. 把整个目录作为 Skill 装进你的 AI 助手（Muse 等支持 Skill 的环境），或直接把 SKILL.md 作为系统提示、`jiangyi/` 作为检索语料。
 4. 之后讲题、出题、答疑都走这套规则：先定位知识点，再按老师口径讲，答疑标注出处。
